@@ -37,19 +37,10 @@ repositories {
 }
 
 dependencies {
-    compile 'javax.servlet:servlet-api:2.5'
-    compile fileTree(dir: 'WebContent/WEB-INF/lib', includes: ['*.jar'])
-    testCompile group: 'junit', name: 'junit', version: '4.+'
+    implementation 'javax.servlet:servlet-api:2.5'
+    implementation fileTree(dir: 'WebContent/WEB-INF/lib', includes: ['*.jar'])
 }
 
 test {
     systemProperties 'property': 'value'
-}
-
-uploadArchives {
-    repositories {
-       flatDir {
-           dirs 'repos'
-       }
-    }
 }
